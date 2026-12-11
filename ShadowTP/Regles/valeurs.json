@@ -1,0 +1,33 @@
+{
+  "description": "Vocabulaire des valeurs : couleurs en francais, nombres en lettres, cotes, unites. Modifiable sans toucher au code.",
+  "couleurs": {
+    "blanc": "white", "blanche": "white", "blancs": "white", "blanches": "white",
+    "noir": "black", "noire": "black", "noirs": "black", "noires": "black",
+    "rouge": "red", "rouges": "red",
+    "bleu": "blue", "bleue": "blue", "bleus": "blue", "bleues": "blue",
+    "vert": "green", "verte": "green", "verts": "green", "vertes": "green",
+    "jaune": "yellow", "jaunes": "yellow",
+    "gris": "gray", "grise": "gray", "grises": "gray",
+    "orange": "orange", "oranges": "orange",
+    "violet": "purple", "violette": "purple", "violets": "purple", "violettes": "purple",
+    "rose": "pink", "roses": "pink",
+    "marron": "brown", "brun": "brown", "brune": "brown",
+    "bleu clair": "lightblue", "gris clair": "lightgray", "vert clair": "lightgreen",
+    "bleu fonce": "darkblue", "gris fonce": "darkgray", "vert fonce": "darkgreen", "rouge fonce": "darkred",
+    "transparent": "transparent", "transparente": "transparent", "dore": "gold", "doree": "gold", "beige": "beige", "argent": "silver"
+  },
+  "nombres": {
+    "un": 1, "une": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 6, "sept": 7, "huit": 8, "neuf": 9, "dix": 10,
+    "onze": 11, "douze": 12, "treize": 13, "quatorze": 14, "quinze": 15, "seize": 16, "vingt": 20, "trente": 30,
+    "quarante": 40, "cinquante": 50, "soixante": 60, "cent": 100, "premier": 1, "premiere": 1, "second": 2, "seconde": 2,
+    "deuxieme": 2, "troisieme": 3, "quatrieme": 4, "cinquieme": 5, "derniere": -1, "dernier": -1
+  },
+  "cotes": {
+    "haut": "top", "bas": "bottom", "gauche": "left", "droite": "right", "dessus": "top", "dessous": "bottom"
+  },
+  "unites": {
+    "px": "px", "pixel": "px", "pixels": "px", "%": "%", "pourcent": "%", "pour cent": "%", "pourcents": "%",
+    "em": "em", "rem": "rem", "vh": "vh", "vw": "vw", "fr": "fr", "pt": "pt"
+  },
+  "couleursCss": ["white", "black", "red", "blue", "green", "yellow", "gray", "grey", "orange", "purple", "pink", "brown", "lightblue", "lightgray", "lightgrey", "lightgreen", "darkblue", "darkgray", "darkgreen", "darkred", "navy", "silver", "gold", "beige", "transparent", "teal", "maroon", "olive", "cyan", "magenta", "lime", "aqua", "fuchsia", "violet", "whitesmoke", "tomato", "coral", "salmon", "skyblue", "steelblue", "royalblue", "crimson", "indigo", "khaki", "ivory", "lavender", "lightyellow", "darkgrey", "currentcolor", "inherit"]
+}
