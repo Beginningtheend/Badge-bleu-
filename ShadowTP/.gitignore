@@ -1,0 +1,7 @@
+# Supports de cours du professeur (telecharges par Tests/Telecharger-Corpus.ps1) : non publies
+Tests/Corpus/
+# Sorties d'execution
+Logs/*
+!Logs/.gitkeep
+Sortie/
+Tests/Resultats/
